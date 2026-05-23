@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.DS_Store
+public/generated/*.png
+public/generated/*.mp4
+.env.local
+*.log
